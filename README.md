@@ -17,3 +17,23 @@ Diseñado y desarrollado originalmente por Andreas Öman (Lonelycoder AB), Movia
 
 # Guía de instalacion
   
+## Para Tiramisu
+
+* Ve a la sección de "releases" y descarga el paquete "MovianU_Tiramisu.zip"
+* Descomprime el paquete y la carpeta "wiiu" muévela a la raíz de la tarjeta sd y listo.
+* Pon la tarjeta sd de nuevo a tu Wii U, enciende la consola, abre homebrew launcher e inicia la aplicacion.
+
+## Para Aroma
+
+* Ve a la sección de "releases" y descarga el paquete "MovianU_Aroma.zip"
+* Descomprime el paquete y la carpeta "wiiu" muévela a la raíz de la tarjeta sd y listo.
+* Pon la tarjeta sd de nuevo a tu Wii U, enciende la consola y en el menu de Wii U aparecerá la aplicacion del navegador.
+
+# Creditos
+
+* Creador Original: Andreas Öman (Lonelycoder AB)
+* Lic. Agok: Por desarrollar la versión de Movian para Wii U.
+* Wikiblog: Por crear el repositorio de la aplicacion.
+* Claude: Por ayudarnos en parte del desarrollo.
+
+Este es un trabajo de The Wii U Society 😎.
